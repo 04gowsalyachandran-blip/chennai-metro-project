@@ -1,0 +1,5 @@
+Model,Horizon_Days,MAE,RMSE
+Baseline (last week),1,22789,36116
+Random Forest,1,12103,15875
+Baseline (5 weeks back),30,24542,35886
+Random Forest,30,22459,27815

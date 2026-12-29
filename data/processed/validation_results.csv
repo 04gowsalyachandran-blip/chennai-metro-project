@@ -1,0 +1,19 @@
+Check,Result
+dim_date: no missing values,PASS
+dim_date: no duplicate rows,PASS
+dim_station: no missing values,PASS
+dim_station: no duplicate rows,PASS
+fact_hourly: no missing values,PASS
+fact_hourly: no duplicate rows,PASS
+fact_station_daily: no missing values,PASS
+fact_station_daily: no duplicate rows,PASS
+Date is unique in dim_date,PASS
+Station_ID is unique,PASS
+Date + Hour is unique,PASS
+Date + Station + Ticket is unique,PASS
+No missing dates,PASS
+All fact dates exist in dim_date,PASS
+All stations exist in dim_station,PASS
+No negative passenger counts,PASS
+Hourly total = station total on every day,PASS
+Integrated data keeps the same row count,PASS

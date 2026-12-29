@@ -1,0 +1,42 @@
+Station_ID,Station_Name,Line,Is_Interchange,Area_Type,Zone
+1,Wimco Nagar Depot,Blue,No,Residential,North
+2,Wimco Nagar,Blue,No,Residential,North
+3,Thiruvotriyur,Blue,No,Residential,North
+4,Thiruvotriyur Theradi,Blue,No,Residential,North
+5,Kaladipet,Blue,No,Residential,North
+6,Tollgate,Blue,No,Residential,North
+7,New Washermenpet,Blue,No,Residential,North
+8,Tondiarpet,Blue,No,Residential,North
+9,Sir Theagaraya College,Blue,No,Education,North
+10,Washermenpet,Blue,No,Shopping and Market,North
+11,Mannadi,Blue,No,Residential,North
+12,High Court,Blue,No,Office,Central
+13,Chennai Central,Blue and Green,Yes,Transport Hub,Central
+14,Government Estate,Blue,No,Office,Central
+15,LIC,Blue,No,Office,Central
+16,Thousand Lights,Blue,No,Office,Central
+17,AG-DMS,Blue,No,Office,Central
+18,Teynampet,Blue,No,Office,Central
+19,Nandanam,Blue,No,Office,South
+20,Saidapet,Blue,No,Residential,South
+21,Little Mount,Blue,No,Office,South
+22,Guindy,Blue,No,Office,South
+23,Alandur,Blue and Green,Yes,Transport Hub,South
+24,Nanganallur Road,Blue,No,Residential,South
+25,Meenambakkam,Blue,No,Residential,South
+26,Chennai Airport,Blue,No,Transport Hub,South
+27,Egmore,Green,No,Transport Hub,Central
+28,Nehru Park,Green,No,Residential,Central
+29,Kilpauk,Green,No,Residential,Central
+30,Pachaiyappas College,Green,No,Education,Central
+31,Shenoy Nagar,Green,No,Residential,West
+32,Anna Nagar East,Green,No,Residential,West
+33,Anna Nagar Tower,Green,No,Residential,West
+34,Thirumangalam,Green,No,Shopping and Market,West
+35,Koyambedu,Green,No,Shopping and Market,West
+36,CMBT,Green,No,Transport Hub,West
+37,Arumbakkam,Green,No,Residential,West
+38,Vadapalani,Green,No,Shopping and Market,West
+39,Ashok Nagar,Green,No,Residential,West
+40,Ekkattuthangal,Green,No,Office,West
+41,St Thomas Mount,Green,No,Transport Hub,South

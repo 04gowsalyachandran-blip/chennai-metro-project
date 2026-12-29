@@ -1,0 +1,48 @@
+Date,Actual,Expected,Deviation_Pct,Z_Score,Flag,Day_Name,Holiday_Name
+2023-06-29,189547,258170,-26.58,-4.03,Drop,Thursday,Bakrid
+2023-09-06,204081,285392,-28.49,-4.31,Drop,Wednesday,Krishna Jayanthi
+2023-10-02,223919,300170,-25.4,-3.86,Drop,Monday,Gandhi Jayanthi
+2023-10-23,226409,300951,-24.77,-3.77,Drop,Monday,Ayudha Pooja
+2023-11-12,159121,207030,-23.14,-3.53,Drop,Sunday,Deepavali
+2023-12-04,134981,300951,-55.15,-8.19,Drop,Monday,No Holiday
+2023-12-05,166876,293308,-43.11,-6.44,Drop,Tuesday,No Holiday
+2023-12-25,201905,298909,-32.45,-4.89,Drop,Monday,Christmas
+2024-01-15,174636,298909,-41.58,-6.22,Drop,Monday,Pongal
+2024-01-16,220781,292808,-24.6,-3.74,Drop,Tuesday,Thiruvalluvar Day
+2024-01-26,233552,317514,-26.44,-4.01,Drop,Friday,Republic Day
+2024-03-13,209417,311016,-32.67,-4.92,Drop,Wednesday,No Holiday
+2024-03-29,223101,325058,-31.37,-4.73,Drop,Friday,Good Friday
+2024-04-09,227833,305084,-25.32,-3.85,Drop,Tuesday,Telugu New Year
+2024-04-11,221441,305246,-27.45,-4.16,Drop,Thursday,Ramzan
+2024-09-16,245404,328095,-25.2,-3.83,Drop,Monday,Milad-un-Nabi
+2024-10-02,219461,324280,-32.32,-4.87,Drop,Wednesday,Gandhi Jayanthi
+2024-10-11,224936,352382,-36.17,-5.43,Drop,Friday,Ayudha Pooja
+2024-10-31,180291,328800,-45.17,-6.74,Drop,Thursday,Deepavali
+2025-01-14,175202,295448,-40.7,-6.09,Drop,Tuesday,Pongal
+2025-01-16,229106,304888,-24.86,-3.78,Drop,Thursday,Uzhavar Thirunal
+2025-02-19,226749,295211,-23.19,-3.54,Drop,Wednesday,No Holiday
+2025-03-31,233041,337216,-30.89,-4.66,Drop,Monday,Ramzan
+2025-04-10,233316,330345,-29.37,-4.44,Drop,Thursday,Mahaveer Jayanthi
+2025-04-14,216139,328194,-34.14,-5.14,Drop,Monday,Tamil New Year
+2025-04-18,244161,339299,-28.04,-4.25,Drop,Friday,Good Friday
+2025-05-01,227526,317057,-28.24,-4.28,Drop,Thursday,May Day
+2025-08-15,264023,368534,-28.36,-4.29,Drop,Friday,Independence Day
+2025-08-27,262811,346100,-24.06,-3.67,Drop,Wednesday,Vinayagar Chathurthi
+2025-09-05,260633,368534,-29.28,-4.43,Drop,Friday,Milad-un-Nabi
+2025-10-01,249545,344478,-27.56,-4.18,Drop,Wednesday,Ayudha Pooja
+2025-10-02,244948,354020,-30.81,-4.65,Drop,Thursday,Vijaya Dasami / Gandhi Jayanthi
+2025-10-20,183188,354646,-48.35,-7.2,Drop,Monday,Deepavali
+2025-11-19,413776,311192,32.96,4.64,Spike,Wednesday,No Holiday
+2025-12-25,239757,319916,-25.06,-3.81,Drop,Thursday,Christmas
+2026-01-15,184623,316138,-41.6,-6.22,Drop,Thursday,Pongal
+2026-01-16,235225,349638,-32.72,-4.93,Drop,Friday,Thiruvalluvar Day
+2026-01-26,254826,341299,-25.34,-3.85,Drop,Monday,Republic Day
+2026-03-11,248609,351842,-29.34,-4.44,Drop,Wednesday,No Holiday
+2026-03-31,262509,356270,-26.32,-4.0,Drop,Tuesday,Mahaveer Jayanthi
+2026-04-03,230993,386377,-40.22,-6.02,Drop,Friday,Good Friday
+2026-04-14,253282,352359,-28.12,-4.26,Drop,Tuesday,Tamil New Year
+2026-05-01,236883,355876,-33.44,-5.03,Drop,Friday,May Day
+2026-05-28,240011,317574,-24.42,-3.72,Drop,Thursday,Bakrid
+2026-08-26,268256,361094,-25.71,-3.91,Drop,Wednesday,Milad-un-Nabi
+2026-09-04,253755,380088,-33.24,-5.0,Drop,Friday,Krishna Jayanthi
+2026-09-14,251221,365295,-31.23,-4.71,Drop,Monday,Vinayagar Chathurthi
