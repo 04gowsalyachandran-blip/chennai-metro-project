@@ -6,8 +6,8 @@ Internship project analysing Chennai Metro ridership with MySQL and Power BI.
 MySQL database, SQL queries, data validation, data model, DAX and dashboard.
 
 ## Status
-- Done: MySQL database, data loading, validation, KPI queries, Power BI relationships
-- Pending: DAX measures, four dashboard pages, final report
+Completed: MySQL database, data loading, validation, KPI queries,
+Power BI relationships, DAX measures, four dashboard pages, final report
 
 ## Data
 1 April 2023 to 30 September 2026. CSV files are not included in this repository.
